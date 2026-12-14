@@ -1,6 +1,6 @@
 ### Diogo Costa (`0xCosta`)
 
-Final-year BSc Student in Cybersecurity & Computer Networks at ESTG - P.PORTO · Portugal
+Final-year BSc Student in Cybersecurity & Computer Networks at ESTG - UT.PORTO · Portugal
 
 * **Security:** Offensive Security, Digital Forensics & Applied Cryptography
 * **Networking:** Network Design, Linux Administration & Distributed Systems
