@@ -6,15 +6,8 @@ Final-year BSc Student in Cybersecurity & Computer Networks at ESTG - UT.PORTO Â
 * **Networking:** Network Design, Linux Administration & Distributed Systems
 * **Engineering:** Full-Stack Web Development & Object-Oriented Programming
 
-![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-181717?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-181717?style=flat-square&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
 ![Kali](https://img.shields.io/badge/Kali_Linux-181717?style=flat-square&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-181717?style=flat-square&logo=wireshark&logoColor=white)
+
 
 ### ðŸ“Š GitHub Stats
 
